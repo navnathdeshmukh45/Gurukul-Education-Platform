@@ -1,1 +1,87 @@
-lorem34
+gurukul-platform/
+│
+├── apps/
+│   ├── web/                # Next.js frontend
+│   ├── api/                # Backend service
+│   └── admin/              # Admin dashboard (optional)
+│
+├── packages/               # Shared code
+│   ├── ui/                 # Reusable UI components
+│   ├── config/             # Global configs
+│   ├── utils/              # Helper functions
+│   └── types/              # TypeScript types
+│
+├── infrastructure/         # DevOps configs
+│   ├── docker/
+│   ├── nginx/
+│   └── terraform/
+│
+├── docs/                   # Documentation
+├── scripts/                # Automation scripts
+├── .env
+└── README.md
+
+
+apps/web/
+│
+├── public/
+├── src/
+│   ├── app/                # App Router (Next.js 13+)
+│   │   ├── (auth)/
+│   │   ├── (marketing)/    # Home, About, Blogs
+│   │   ├── (courses)/      # Courses pages
+│   │   ├── dashboard/      # Student dashboard
+│   │   └── layout.tsx
+│
+│   ├── components/
+│   │   ├── common/         # Buttons, Inputs
+│   │   ├── layout/         # Navbar, Footer
+│   │   ├── courses/
+│   │   ├── tests/
+│   │   └── charts/
+│
+│   ├── features/           # Feature-based modules
+│   │   ├── auth/
+│   │   ├── courses/
+│   │   ├── test-series/
+│   │   ├── blogs/
+│   │   └── payments/
+│
+│   ├── hooks/              # Custom hooks
+│   ├── services/           # API calls (Axios)
+│   ├── store/              # Zustand/Redux
+│   ├── lib/                # External configs
+│   ├── styles/
+│   └── types/
+
+apps/api/
+│
+├── src/
+│   ├── modules/            # Feature-based modules
+│   │   ├── auth/
+│   │   ├── users/
+│   │   ├── courses/
+│   │   ├── test-series/
+│   │   ├── results/
+│   │   ├── blogs/
+│   │   └── payments/
+│
+│   ├── common/
+│   │   ├── middleware/
+│   │   ├── utils/
+│   │   ├── constants/
+│   │   └── decorators/
+│
+│   ├── config/
+│   │   ├── db.ts
+│   │   ├── env.ts
+│   │   └── logger.ts
+│
+│   ├── database/
+│   │   ├── migrations/
+│   │   ├── seeds/
+│   │   └── models/
+│
+│   ├── routes/
+│   ├── app.ts
+│   └── server.ts
