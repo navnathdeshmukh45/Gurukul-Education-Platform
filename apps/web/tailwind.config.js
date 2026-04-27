@@ -6,9 +6,16 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        primary: '#1f4db6',
-        'primary-dark': '#163d91',
-        secondary: '#0f9d58',
+        primary: '#6366F1',
+        'primary-dark': '#4F46E5',
+        'primary-light': '#818CF8',
+        secondary: '#10B981',
+        'secondary-dark': '#059669',
+        accent: '#F59E0B',
+        danger: '#EF4444',
+        success: '#10B981',
+        warning: '#F59E0B',
+        info: '#3B82F6',
       },
     },
   },

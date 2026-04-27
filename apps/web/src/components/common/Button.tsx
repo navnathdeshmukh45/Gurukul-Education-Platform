@@ -11,12 +11,12 @@ export default function Button({
   className = '',
   ...props
 }: ButtonProps) {
-  const baseStyles = 'font-medium rounded-lg transition hover:shadow-md';
+  const baseStyles = 'font-medium rounded-lg transition hover:shadow-md transform hover:-translate-y-0.5';
 
   const variantStyles = {
-    primary: 'bg-blue-600 text-white hover:bg-blue-700',
-    secondary: 'bg-green-600 text-white hover:bg-green-700',
-    outline: 'bg-transparent text-blue-600 border border-blue-600 hover:bg-blue-50',
+    primary: 'bg-primary text-white hover:bg-primary-dark',
+    secondary: 'bg-secondary text-white hover:bg-secondary-dark',
+    outline: 'bg-transparent text-primary border border-primary hover:bg-indigo-50',
   };
 
   const sizeStyles = {

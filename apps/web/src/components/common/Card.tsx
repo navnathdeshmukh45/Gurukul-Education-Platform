@@ -8,11 +8,11 @@ interface CardProps extends React.HTMLAttributes<HTMLDivElement> {
 export default function Card({ title, description, children, className = '', ...props }: CardProps) {
   return (
     <div
-      className={`bg-white rounded-lg shadow-md border border-gray-200 p-6 ${className}`}
+      className={`bg-white rounded-2xl shadow-lg border border-gray-100 p-6 hover:shadow-xl transition ${className}`}
       {...props}
     >
-      {title && <h3 className="text-xl font-bold mb-2">{title}</h3>}
-      {description && <p className="text-gray-600 mb-4">{description}</p>}
+      {title && <h3 className="text-xl font-bold mb-2 text-gray-900">{title}</h3>}
+      {description && <p className="text-gray-600 mb-4 leading-relaxed">{description}</p>}
       {children}
     </div>
   );
